@@ -85,6 +85,7 @@ namespace whi_rviz_plugins
         setTempHumVisibility(false);
         setLabelIcon(ui_->label_temperature, "/icons/classes/temperature.png", 24);
         setLabelIcon(ui_->label_humidity, "/icons/classes/humidity.png", 24);
+        setLabelIcon(ui_->label_pm25, "/icons/classes/pm25.png", 24);
         // buttons
         ui_->pushButton_estop->setCheckable(true);
         QIcon icon;
@@ -317,6 +318,10 @@ namespace whi_rviz_plugins
                 else if (it.key == "humidity")
                 {
                     ui_->label_humidity_text->setText(it.value.c_str() + QString("%"));
+                }
+                else if (it.key == "pm25")
+                {
+                    ui_->label_pm25_text->setText(it.value.c_str());
                 }
             }
         }
