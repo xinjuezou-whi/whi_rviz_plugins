@@ -414,6 +414,10 @@ namespace whi_rviz_plugins
         ui_->label_temperature_text->setVisible(Visibale);
         ui_->label_humidity->setVisible(Visibale);
         ui_->label_humidity_text->setVisible(Visibale);
+        ui_->label_pm25->setVisible(Visibale);
+        ui_->label_pm25_text->setVisible(Visibale);
+        ui_->label_reserved->setVisible(false);
+        ui_->label_reserved_text->setVisible(false);
     }
 
     void StatePanel::setBatteryIcon(QLabel* Label, int Soc)
