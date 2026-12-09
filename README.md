@@ -86,7 +86,9 @@ A general 2D line plot plugin fed by message whi_interfaces/WhiLineChart2D. This
 ### Dependencies
 
 ```
+sudo apt update
 sudo apt install -y libqwt-qt5-dev
+sudo apt install pcl-tools
 ```
 
 Then clone package `whi_interfaces` and `whi_rviz_plugins` to your workspace:
